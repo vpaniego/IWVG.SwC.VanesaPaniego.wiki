@@ -1,2 +1,2 @@
 ### Point
-Maneja coordenadas de dos dimensiones x e y.
+Maneja coordenadas de dos dimensiones **x** e **y**.
