@@ -1,0 +1,13 @@
+Welcome to the IWVG.SwC.VanesaPaniego wiki!
+
+Se pretende realizar una ampliación del proyecto actual.
+
+Actualmente está compuesto de las siguiente clases:
+
+* DecimalCollection
+* Fraction
+* Ponint
+* User
+
+Cada una de las mejoras propuestas será abordada por los programadores asignados a este proyecto y que se detalla en cada una de las clases mencionadas.
+
