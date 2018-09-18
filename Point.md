@@ -14,4 +14,4 @@ Se pide:
     * **getZ()**
     * **setZ(int z)**
 4. Añadir y superar test específico de la mejora.
-   * Crear método **testPointIntIntInt()** en la clase PointTest().
+   * Crear método **_testPointIntIntInt()_** en la clase _**PointTest()**_.
