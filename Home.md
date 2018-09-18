@@ -4,7 +4,7 @@ Se pretende realizar una ampliación del proyecto actual.
 
 Actualmente está compuesto de las siguiente clases:
 
-* DecimalCollection
+* [DecimalCollection](https://github.com/vpaniego/IWVG.SwC.VanesaPaniego/wiki/DecimalCollection)
 * Fraction
 * Point
 * User
