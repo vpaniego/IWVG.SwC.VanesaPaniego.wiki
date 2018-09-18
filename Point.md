@@ -12,5 +12,6 @@ Se pide:
 2. Añadir nuevo constructor para tres coordenadas **_Point(int x, int y, int z)_**.
 3. Añadir método unitVector(). Este método calculará la norma del vector unitario.
    * El cálculo se hará siguiendo la siguiente fórmula: sqrt((x * x) + (y * y) + (z * z)) 
-4. Añadir y superar test específico de la mejora.
+4. Modificar el método toString() para tener en cuenta la tercera coordenada.
+5. Añadir y superar test específico de la mejora.
    * Crear método **_testPointIntIntInt()_** en la clase _**PointTest()**_.
